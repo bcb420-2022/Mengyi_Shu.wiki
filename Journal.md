@@ -1,1 +1,0 @@
-where journal goes
