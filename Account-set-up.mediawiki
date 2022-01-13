@@ -1,0 +1,17 @@
+
+'''Purpose''': 
+#To set up my wiki page and finish first journal
+#Edit the class wiki page and put my wiki link and repository link in class wiki page
+<br>
+'''Estimate Duration''': ~1hr
+
+'''Actual Duration''':~1.5hr
+<br>
+'''Procedure''':
+#Open Quercus in the Module section watch lecture_Welcome.mp4 video.
+#Open Course Set up section and go to  https://github.com/bcb420-2022/Student_Wiki/issues ,post new issue with my name.
+#Wait for instructor to create repository and accept two invitation.
+#Read Pre course preparation https://bcb420-2022.github.io/General_course_prep/ in thins link and finish all the tasks.
+#While doing the task, the main wiki page is setted up
+#Edit the public class wiki page and put my information there.
+
