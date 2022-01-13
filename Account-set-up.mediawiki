@@ -26,5 +26,8 @@
 
 '''Cross-Reference'''
 
-https://bcb420-2022.github.io/General_course_prep/insights.html#further-reading-links-and-resources-2
+Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2022.github.io/General_course_prep/
+Quercus (2022). Course Setup.https://q.utoronto.ca/courses/248455/pages/course-set-up?module_item_id=3210826
+
+
 
