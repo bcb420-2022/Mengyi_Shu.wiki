@@ -14,4 +14,17 @@
 #Read Pre course preparation https://bcb420-2022.github.io/General_course_prep/ in thins link and finish all the tasks.
 #While doing the task, the main wiki page is setted up
 #Edit the public class wiki page and put my information there.
+<br>
+'''Conclusion'''
+#In this task I've learned the basic syntax of wiki page language
+#I've learned to edit the wiki page in github
+#Leaerned how to write journal for this course and future course
+#Learned about acedemic intergrity and plagrism policy
+<br>
+'''Next Tasks'''
+#Finish watching docker video and set up the docker
+
+'''Cross-Reference'''
+
+https://bcb420-2022.github.io/General_course_prep/insights.html#further-reading-links-and-resources-2
 
