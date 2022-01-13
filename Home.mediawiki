@@ -7,6 +7,7 @@ email address : mengyi.shu@mail.utoronto.ca
 <br>
 ==Journal==
 #[[Account set up]]
+#[[Docker set up]]
 ==insights!==
 
 
@@ -15,5 +16,4 @@ email address : mengyi.shu@mail.utoronto.ca
 
 
 
-[[Category:BCB410_2022]]
 
