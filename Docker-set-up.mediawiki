@@ -1,0 +1,47 @@
+===Purpose===
+#To install and play around Docker
+#Understand concept of image and container
+<br>
+===Duration===
+'''Estimate Duration''': ~1hr
+
+'''Actual Duration''':~1.5hr<br>
+'''Date Started''':2022-01-12
+'''Date Finished''':2022-01-13
+<br>
+===Procedure===
+#Open Quercus in the Module section watch lecture_docker video.
+#Install Docker: https://www.docker.com/products/docker-desktop
+#Read instructions about docker here https://docker-curriculum.com/ and from course prep. website https://bcb420-2022.github.io/R_basics/r-install.html#r_docker
+#After install Docker, run this command
+<code>docker run -e PASSWORD=changeit --rm \
+  -v ${PWD}:/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2022</code>
+#And image for BCB420 is successefully installed
+#I opened my browser and went to localhost:8787 and logged in
+#Saved my first R notbook called test
+<br>
+===Result===
+#Docker is installed
+#File can be created and saved
+#But the saved file cannot be found in local computer
+<br>
+===Conclusion===
+#In this task I've learned the installation steps for docker
+#Basic concept about image and container in Docker
+#The problem might be facing as a bioinformatician such as unable to reproduce the same result due to package or platform update.
+===Next Tasks===
+#Fix the problem that save file cannot be found in local computer
+#Finish review the basic R section
+
+===Cross-Reference===
+
+Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2022.github.io/General_course_prep/
+
+Quercus (2022). Course Setup.https://q.utoronto.ca/courses/248455/pages/course-set-up?module_item_id=3210826
+
+Steipe, B., & Isserlin, R. (2022).https://bcb420-2022.github.io/R_basics/r-install.html#r_docker
+
+Wikipedia(2022). Help:formatting https://www.mediawiki.org/wiki/Help:Formatting
+
+
