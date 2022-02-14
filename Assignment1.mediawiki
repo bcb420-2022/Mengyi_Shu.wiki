@@ -12,7 +12,7 @@
 ===Procedure===
 #Follow the procdedure in the lecture notes
 #Looking for interesting dataset,which I chose single cell data about lukemia
-#GSE153319,the title is Single cell transcriptomc analysis of CD34+ cells from primary myelofibrosis patient
+#GSE160499,the title is Nrf2 overexpression increases risk of high tumor mutation burden in acute myeloid leukemia
 <br>
 ===Result===
 
