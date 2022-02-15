@@ -5,9 +5,9 @@
 ===Duration===
 '''Estimate Duration''': ~12hr
 
-'''Actual Duration''':~1.5hr<br>
+'''Actual Duration''':~24hr<br>
 '''Date Started''':2022-02-14
-'''Date Finished''':2020-01-12
+'''Date Finished''':2020-02-15
 <br>
 ===Procedure===
 #Follow the procdedure in the lecture notes
