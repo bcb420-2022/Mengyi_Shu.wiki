@@ -25,13 +25,15 @@
 #Start working on identifier marker
 #look through the list of all avialeble marts and in different version
 #Finish the Identifying part by follow the similar procedure in lecture slides
+#Add comment and finish up the interpret section
 
 ===Result===
-
+A report of finding dataset and brief normalizaition and identifying mapping is finished
 ===Conclusion===
-
+While I am doing the project, there are many technical issues which waste a lot of my time
+Next time I need to start early of the assignment so I have enough time to deal with accident like this
 ===Next Tasks===
-
+Review the identifying mapping part, I does not quit understand this part well
 
 ===Cross-Reference===
 
