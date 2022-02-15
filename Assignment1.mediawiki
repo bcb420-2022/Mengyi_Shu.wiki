@@ -26,6 +26,9 @@
 #look through the list of all avialeble marts and in different version
 #Finish the Identifying part by follow the similar procedure in lecture slides
 #Add comment and finish up the interpret section
+#Debug and understand identifier mapping
+#Improve the intrepret questions
+#upload the link to student wiki and github
 
 ===Result===
 A report of finding dataset and brief normalizaition and identifying mapping is finished
