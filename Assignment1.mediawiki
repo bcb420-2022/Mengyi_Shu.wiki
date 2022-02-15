@@ -21,6 +21,9 @@
 #The next step is normalization
 #Try box plot and density plot
 #Applying TMM to the dataset and use the neew normalization factor to visualize samples again
+#Start working on dispersion and use representation to visualize them.
+#Start working on identifier marker
+#look through the list of all avialeble marts and in different version
 ===Result===
 
 ===Conclusion===
