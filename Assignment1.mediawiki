@@ -13,7 +13,14 @@
 #Follow the procdedure in the lecture notes
 #Looking for interesting dataset,which I chose single cell data about lukemia
 #GSE160499,the title is Nrf2 overexpression increases risk of high tumor mutation burden in acute myeloid leukemia
-<br>
+#Read the published paper about this data set
+#Load the data set into R
+#After play around the data set such as accesse the information about the platform and technology I start working on basic filtering about the data
+#I first look at how many genes we have and how many sample we have
+#Then reduce the noninformative features and delete duplicated genes
+#The next step is normalization
+#Try box plot and density plot
+#Applying TMM to the dataset and use the neew normalization factor to visualize samples again
 ===Result===
 
 ===Conclusion===
