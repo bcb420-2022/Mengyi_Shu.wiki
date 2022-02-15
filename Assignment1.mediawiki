@@ -24,6 +24,8 @@
 #Start working on dispersion and use representation to visualize them.
 #Start working on identifier marker
 #look through the list of all avialeble marts and in different version
+#Finish the Identifying part by follow the similar procedure in lecture slides
+
 ===Result===
 
 ===Conclusion===
