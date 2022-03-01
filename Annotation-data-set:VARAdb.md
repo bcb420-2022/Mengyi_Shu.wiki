@@ -7,11 +7,16 @@ Date started:2022/03/01
 Date completed:2022/0301
 <br>
 ## Procedures
-1.Google annotation data set for human genes
-2.Find the interesting website
-3.Paly around with the website
-4.Answer the question
-5.Post the sourse on student wiki
+1. Google annotation data set for human genes
+
+2. Find the interesting website
+
+3. Paly around with the website
+
+4. Answer the question
+
+5. Post the sourse on student wiki
+
 ## Result
 The database I found is called [VARAdb](https://academic.oup.com/nar/article/49/D1/D1431/5937088)
  
