@@ -54,7 +54,7 @@ We can conclude that decrease in gene set size can increase the specificity of t
 
 ====Which of the 4 ovarian cancer expression subtypes do you think this list represents?====
 Subtypes of ovarian carcinomas are termed ‘immunoreactive’, ‘differentiated’, ‘proliferative’, and ‘mesenchymal’ on the basis of gene content in the clusters.
-T-cell chemokine ligands CXCL11 and CXCL10 and the receptor CXCR3 are all included in our gene lists, high expression of these genes characterizes the immunoreactive subtype.
+Given the list of the terms which relates to the immune system,it characterizes the immunoreactive subtype.
 ====Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?====
 According to the result,TFEC associated with terms : "response to stimulus", "cytokine production", and "positive regulation of biological processes".These are pathways in protein positive regulation in response to stress.
 <br>
