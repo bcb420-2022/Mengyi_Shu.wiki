@@ -1,0 +1,74 @@
+===Purpose===
+#Run G:Profiler on designated set of genes
+#Answer questions
+
+<br>
+===Duration===
+'''Estimate Duration''': ~1hr
+
+'''Actual Duration''':~1.5hr<br>
+'''Date Started''':2022-03-08
+'''Date Finished''':2022-03-08
+<br>
+===Procedure===
+#Open Quercus in the Module section and get input list if genes
+#Iopen g:profile web
+#Set up the parameter for g:profile:Data sources : Reactome, Go biologoical process, and Wiki pathways
+Multiple hypothesis testing - Benjamini hochberg
+#Run query
+#Analyze the result and answer questions
+<br>
+===Result===
+====What is the top term returned in each data source?====
+GO:BP: "immune response" 
+
+Reactome: "Immune System" 
+
+Wiki Pathways: "Allograft Rejection" 
+====How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)====
+GO:BP: "immune response" ： 2020 genes
+
+Reactome: "Immune System" ：2041 genes
+
+Wiki Pathways: "Allograft Rejection" ：88 genes
+
+====How many genes from our query are found in the above genesets?====
+GO:BP: "immune response" ： 409 genes from query
+
+Reactome: "Immune System" ：334 genes from query
+
+Wiki Pathways: "Allograft Rejection" ：287 genes from query
+
+====Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?====
+GO:BP:positive regulation of leukocyte cell-cell adhesion
+
+Reactome:Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
+
+Wiki Pathways: Allograft Rejection
+
+The top terms for GO and reactome become more specific compare to immune reponse and immune system,and the number of terms decreased for GO and reactome
+The number of query genes found in geneset is the same.
+
+We can conclude that decrease in gene set size can increase the specificity of the result. 
+
+
+====Which of the 4 ovarian cancer expression subtypes do you think this list represents?====
+Subtypes of ovarian carcinomas are termed ‘immunoreactive’, ‘differentiated’, ‘proliferative’, and ‘mesenchymal’ on the basis of gene content in the clusters.
+T-cell chemokine ligands CXCL11 and CXCL10 and the receptor CXCR3 are all included in our gene lists, high expression of these genes characterizes the immunoreactive subtype.
+====Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?====
+According to the result,TFEC associated with terms : "response to stimulus", "cytokine production", and "positive regulation of biological processes".These are pathways in protein positive regulation in response to stress.
+<br>
+===Conclusion===
+#G:profiler is a a website to analysi gene rich analysis in very breif and simple way
+
+===Cross-Reference===
+
+
+
+Quercus (2022). Course Setup.https://q.utoronto.ca/courses/248455/pages/course-set-up?module_item_id=3210826
+
+https://biit.cs.ut.ee/gprofiler/gost
+
+
+
+
