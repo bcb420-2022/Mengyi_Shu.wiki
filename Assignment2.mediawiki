@@ -15,8 +15,12 @@
 #Show the pre-normalizing result with boxplot and desnity plot 
 #Visualize the post normalization data with MDS
 #The next step is differential gene expression analysis
-#Calculating p values based on high verses low expression 
-#
+#Calculating p values based on high verses low expression using the R function glmQLFTest() and I choose BH method for multitest correction
+#After differentiated gene expression analysis the result is visualized by volcano and heatmap
+#The next step is to fo the Thresholded over-representation analysis section using Gprofiles
+#I choose GO:BP,REAC and wiki pathways because they are very comprehensive
+#G profiles is web-based analysis tool therefore I need to do the analysis on website and up;pad picture to R local folder
+#Then I answer the questions in report and look through paper that support my evidence
 
 ===Result===
 
