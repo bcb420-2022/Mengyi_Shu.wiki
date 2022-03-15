@@ -26,9 +26,12 @@
 The detailed result will be shown in the report as post in code github
 ===Conclusion===
 
-In some degree the over-representation results show the pathways about hematopoietic pathways which is a feature of AML patients. AML is a disease that result in abnormal comosition of hematopoietic cells. The upregulating in hemopoiesis pathway indicates that patients are have aberrant pattern of blood cells. In addition, the pathway that downregulating are pathways involves in cell proliferation and apoptosis.The paper had indicates that patients with  Nrf2 over expression have  ability to protect AML cells from apoptosis, therefore genes that involves in apoptosis is downregulated
-===Next Tasks===
-Post the relavant work in student wiki
+In some degree the over-representation results show the pathways about hematopoietic pathways which is a feature of AML patients. AML is a disease that result in abnormal comosition of hematopoietic cells. The upregulating in hemopoiesis pathway indicates that patients are have aberrant pattern of blood cells. In addition, the pathway that downregulating are pathways involves in cell proliferation and apoptosis.The paper had indicates that patients with  Nrf2 over expression have  ability to protect AML cells from apoptosis, therefore genes that involves in apoptosis is downregulated.
+
+In the upregulating over-representing analysis result, there are many structural gene such as genes that involves in ECM. In Izzi et.al(2017)'s paper indicates that acute leukemia will change the microenvironment and give rise to leukemia clones.There are around 80 ECM genes are cahracteristizes as leukemia cells.
+
+In conclusion the analysis result is consisted with the paper's finding.
+
 
 
 ===Cross-Reference===
