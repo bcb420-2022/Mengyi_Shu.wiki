@@ -1,6 +1,6 @@
 ===Purpose===
-#Select a dataset and play around with it
-#How to filter and normalized data
+#Continue work from A1
+#Analyze the differential expressed gene and over-representing threshold analysis
 <br>
 ===Duration===
 '''Estimate Duration''': ~12hr
