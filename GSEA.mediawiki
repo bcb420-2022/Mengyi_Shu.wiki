@@ -1,0 +1,78 @@
+===Purpose===
+#Run GSEA and analyze the result
+#Answer the questions
+
+<br>
+===Duration===
+'''Estimate Duration''': ~1hr
+
+'''Actual Duration''':~1.5hr<br>
+'''Date Started''':2022-03-22
+'''Date Finished''':2022-03-22
+<br>
+===Procedure===
+#Download GSEA
+#Create new folder and git clone the ranked gene list from https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk
+#SDown load gene set fmt files from http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_with_GO_iea_March_01_2022_symbol.gmt
+#Upload the these two files in GSEA load data session
+#Set up parameters
+##maximum geneset size of 200
+##minimum geneset size of 15
+##No Collapse
+##permutation:1000
+#Run analysis and answer the questions
+
+<br>
+===Result===
+====Explain the reasons for using each of the above parameters.====
+
+maximum geneset size of 200:too large geneset size will increase the time and decrease efficeiency
+
+
+minimum geneset size of 15:too small geneset size will lead the result to inacurate and unreliable
+
+
+No Collapse:We do not have any chip platform and we want to keep the original data in its orginal format
+
+
+Permuation of 1000:The p-values for the GSEA test statistics are calculated by permutation.Permutation allow the rearrange the gens for each geneset and do n times randomlization then calculate ES for each rearrangement.The default values allowed for reliable p-value and not increase much of the running time.
+
+====What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:====
+Mesenchymal:HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+
+Immunoreactive: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+
+===What is its pvalue, ES, NES and FDR associated with it.===
+Mesenchymal:P-value:	0.0,ES:0.8629147,NES:	2.5433006,FDR:0.0
+
+Immunoreactive:P-value:	0.0,ES:	-0.85799634,NES:	-2.9392998,FDR:0.0
+
+====How many genes in its leading edge?====
+
+Mesenchymal: 144
+
+
+Immunoreactive:80
+
+
+
+====What is the top gene associated with this geneset.====
+Mesenchymal: FBN1
+
+
+Immunoreactive:PROCR
+
+===Conclusion===
+#when you have a unknown function ranked gene list, GSEA can comprehensively helps you to identify its function by GSEA through  comparing the geneset the most enriched in the unknown function one 
+
+===Cross-Reference===
+
+
+
+Quercus (2022). Course Setup.https://q.utoronto.ca/courses/248455/pages/course-set-up?module_item_id=3210826
+
+GSEAhttps://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
+
+
+
+
