@@ -20,6 +20,11 @@
 #Parameters is the same in the GSEA homework because its is standard and efficient.
 #Analysze the GSEA result and answer the questions
 #Next step is Visualize your Gene set Enrichment Analysis in Cytoscape
+#Generate networks and adjust the cutoff score to reduce the number of nodes and edges.
+#Make the publication ready figure and annotate the network
+#Interpret the graphs and find out the major themes
+#Compare the themes with the result in assignment 2.
+
 
 ===Result===
 The detailed result will be shown in the report as post in code github
