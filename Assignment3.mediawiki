@@ -1,6 +1,6 @@
 ===Purpose===
 #Continue work from A2
-#Analyze the differential expressed gene and over-representing threshold analysis
+#Data set Pathway and Network Analysis
 <br>
 ===Duration===
 '''Estimate Duration''': ~12hr
@@ -24,17 +24,17 @@
 #Make the publication ready figure and annotate the network
 #Interpret the graphs and find out the major themes
 #Compare the themes with the result in assignment 2.
+#Finish up with the intrpretation questions
+#Add post analysis with drugs target for AML patients
 
 
 ===Result===
 The detailed result will be shown in the report as post in code github
 ===Conclusion===
 
-In some degree the over-representation results show the pathways about hematopoietic pathways which is a feature of AML patients. AML is a disease that result in abnormal comosition of hematopoietic cells. The upregulating in hemopoiesis pathway indicates that patients are have aberrant pattern of blood cells. In addition, the pathway that downregulating are pathways involves in cell proliferation and apoptosis.The paper had indicates that patients with  Nrf2 over expression have  ability to protect AML cells from apoptosis, therefore genes that involves in apoptosis is downregulated.
+in some degree the unregulated gene group's results show the pathways about hematopoietic pathways which is a feature of AML patients. AML is a disease that result in abnormal composition of hematopoietic cells. The up regulating in lymphocyte leukocyte differentiation pathway indicates that patients are have aberrant pattern of blood cells. Besides, in GSEA analysis, the first pathway in up-regulated genes is HALLMARK_TNFA_SIGNALING_VIA_NFKB%MSIGDB_C2%HALLMARK_TNFA_SIGNALING_VIA_NFKB, which represent pathway that involved in triggering cytokine storm. Cancers like AML will have increase in immune cell function which then result in cytokine storm.In addition, the pathway that down regulated are pathways involves in apc g1 degradation,this regulate the degradation of apc in g1 phase in cell cycles. Progression through mitosis is governed by sequential degradation of different cell cylce proteins.This process is facilitated with APC. Down regulating of the cell cycle protein will promote cell growth which satisfied with the characteristics of AML patients.And in GSEA analysis the down regulate pathway is MITOCHONDRIAL TRANSLATION ELONGATION%REACTOME DATABASE ID RELEASE 79%5389840  which is pathway that involves in mitochondria translation elongation and this is a novel pathway.
 
-In the upregulating over-representing analysis result, there are many structural gene such as genes that involves in ECM. In Izzi et.al(2017)'s paper indicates that acute leukemia will change the microenvironment and give rise to leukemia clones.ECM genes played significant roles in shaping the stromal cell-derived extracellular matrix environment for lukemia stem cell that is suitable for give rise to leukemia stem cells.There are around 80 ECM genes are cahracteristizes as leukemia cells.
-
-In conclusion the analysis result is consisted with the paper's finding.
+In conclusion the network analysis is more dissimilar to the result in A2 compare to GSEA result
 
 
 
@@ -45,6 +45,10 @@ In conclusion the analysis result is consisted with the paper's finding.
 3.Edge R https://bioconductor.org/packages/release/bioc/html/edgeR.html
 4. GEOmetadb https://bioconductor.org/packages/release/bioc/html/GEOmetadb.html
 5.Izzi, V., Heljasvaara, R., & Pihlajaniemi, T. (2017). Understanding the extracellular matrix in acute myeloid leukemia. Haematologica, 102(11), 1807–1809. https://doi.org/10.3324/haematol.2017.174847 
+6.Castro, A., Bernis, C., Vigneron, S. et al. The anaphase-promoting complex: a key factor in the regulation of cell cycle. Oncogene 24, 314–325 (2005). https://doi.org/10.1038/sj.onc.1207973
+
+
+7.Schwaller J, Pabst T, Koeffler HP, Niklaus G, Loetscher P, Fey MF, Tobler A. Expression and regulation of G1 cell-cycle inhibitors (p16INK4A, p15INK4B, p18INK4C, p19INK4D) in human acute myeloid leukemia and normal myeloid cells. Leukemia. 1997 Jan;11(1):54-63. doi: 10.1038/sj.leu.2400522. PMID: 9001419.
 
 
 
