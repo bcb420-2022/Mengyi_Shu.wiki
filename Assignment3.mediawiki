@@ -6,21 +6,20 @@
 '''Estimate Duration''': ~12hr
 
 '''Actual Duration''':~24hr<br>
-'''Date Started''':2022-03-14
-'''Date Finished''':2020-03-15
+'''Date Started''':2022-04-04
+'''Date Finished''':2020-04-05
 <br>
 ===Procedure===
 #Reload the normalized data from assignment 1 from GEO with id GSE160499.
 #Defining the sample groups, I separate the patient based on their level of expression high versus low
-#Show the pre-normalizing result with boxplot and desnity plot 
-#Visualize the post normalization data with MDS
-#The next step is differential gene expression analysis
-#Calculating p values based on high verses low expression using the R function glmQLFTest() and I choose BH method for multitest correction
-#After differentiated gene expression analysis the result is visualized by volcano and heatmap
-#The next step is to fo the Thresholded over-representation analysis section using Gprofiles
-#I choose GO:BP,REAC and wiki pathways because they are very comprehensive
-#G profiles is web-based analysis tool therefore I need to do the analysis on website and up;pad picture to R local folder
-#Then I answer the questions in report and look through paper that support my evidence
+#Reload the data from assignment2
+#Next step is working on the Non-thresholded Gene set Enrichment Analysis which is GSEA
+#Prepare the input for pre-ranked GSEA
+#Download the gene dataset from baderlab
+#Creat ranked gene list,the gene name is the row name from ranked file from assignment 2, the rank score is calculated by log10 of the pvalue and sign is decided by the sign of logfold change.
+#Parameters is the same in the GSEA homework because its is standard and efficient.
+#Analysze the GSEA result and answer the questions
+#Next step is Visualize your Gene set Enrichment Analysis in Cytoscape
 
 ===Result===
 The detailed result will be shown in the report as post in code github
